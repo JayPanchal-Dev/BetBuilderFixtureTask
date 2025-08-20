@@ -1,0 +1,40 @@
+﻿.date-btn {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #fff;
+    transition: background 0.2s, color 0.2s;
+}
+
+.date-btn.active {
+    background: #ff4d4f;
+    color: #fff;
+}
+
+.league-card {
+    margin-bottom: 16px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.league-header {
+    background: #d32f2f;
+    color: #fff;
+    padding: 6px 10px;
+    font-weight: 600;
+}
+
+.match-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 10px;
+    border-bottom: 1px solid #e1e1e1;
+    cursor: pointer;
+    background: #f9f9f9;
+}
+
+.match-row:hover {
+    background: #f1f1f1;
+}

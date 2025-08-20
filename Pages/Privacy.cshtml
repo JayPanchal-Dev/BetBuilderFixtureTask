@@ -1,0 +1,38 @@
+﻿@page
+@model PrivacyModel
+@{
+    ViewData["Title"] = "Privacy";
+}
+
+<h1>Privacy Page</h1>
+
+<select id="selectionDropdown" class="form-control">
+    <option>Loading...</option>
+</select>
+
+@section Scripts {
+    <script>
+        async function loadSelections() {
+            try {
+                const response = await fetch("/api/proxy/selections");
+                if (!response.ok) throw new Error("Failed to fetch selections");
+
+                const data = await response.json();
+                const dropdown = document.getElementById("selectionDropdown");
+                dropdown.innerHTML = "";
+
+                data.forEach(item => {
+                    const option = document.createElement("option");
+                    option.value = item.selectionId;
+                    option.text = item.selectionValue;
+                    dropdown.appendChild(option);
+                });
+            } catch (error) {
+                console.error("Error loading selections:", error);
+            }
+        }
+
+        // load when page opens
+        loadSelections();
+    </script>
+}

@@ -1,0 +1,24 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="container mt-4">
+    <h1 class="mb-3">Select Match Date</h1>
+    <div id="datePicker" class="d-flex gap-2 flex-wrap mb-3"></div>
+    <div id="fixtureContainer"></div>
+</div>
+
+<style>
+
+</style>
+
+<!-- External CSS -->
+<link href="~/css/index.css" rel="stylesheet" />
+
+<!-- External JS -->
+<script src="~/js/dateutils.js"></script>
+<script src="~/js/index.js"></script>
+<link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
